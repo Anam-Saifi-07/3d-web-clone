@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinterest Feed</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f8f8f8;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #e60023;
+        }
+
+        .feed {
+            column-count: 4;
+            column-gap: 15px;
+            background-color: pink;
+        }
+
+        .card {
+            background: rgb(201, 107, 107);
+            margin-bottom: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            break-inside: avoid;
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+        }
+
+        .card p {
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 1200px) {
+            .feed {
+                column-count: 3;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .feed {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .feed {
+                column-count: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Pinterest Feed</h1>
+    </header>
+
+    <main class="feed">
+        <div class="card"><img src="https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg?cs=srgb&dl=daylight-environment-forest-459225.jpg&fm=jpg" alt="img1">
+            <p>Image 1</p>
+        </div>
+        <div class="card"><img src="https://images.pexels.com/photos/2059466/pexels-photo-2059466.jpeg?cs=srgb&dl=-2059466.jpg&fm=jpg" alt="img2">
+            <p>Image 2</p>
+        </div>
+        <div class="card"><img src="https://www.pixelstalk.net/wp-content/uploads/2016/07/Desktop-hd-3d-nature-images-download.jpg" alt="img3">
+            <p>Image 3</p>
+        </div>
+        <div class="card"><img src="https://www.pixelstalk.net/wp-content/uploads/2016/07/Free-Amazing-Background-Images-Nature.jpg" alt="img4">
+            <p>Image 4</p>
+        </div>
+        <div class="card"><img src="http://www.gettyimages.co.uk/gi-resources/images/Homepage/Hero/UK/CMS_Creative_164657191_Kingfisher.jpg" alt="img5">
+            <p>Image 5</p>
+        </div>
+        <div class="card"><img src="https://wonderfulengineering.com/wp-content/uploads/2014/10/image-wallpaper-15.jpg" alt="img6">
+            <p>Image 6</p>
+        </div>
+    </main>
+
+</body>
+
+</html>
